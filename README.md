@@ -1,6 +1,6 @@
 # DevColab
 
-DevColab is a JIRA-inspired collaboration platform for developer teams. It includes JWT authentication, role-based project access, task assignment with deadline and priority management, and project-scoped realtime chat powered by Socket.IO.
+DevColab is a collaboration platform for developer teams. It includes JWT authentication, role-based project access, task assignment with deadline and priority management, and project-scoped realtime chat powered by Socket.IO.
 
 ## Stack
 
